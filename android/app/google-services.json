@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "498990654465",
+    "project_id": "fyp-management-system-adc50",
+    "storage_bucket": "fyp-management-system-adc50.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498990654465:android:b15157072926af99d2cc00",
+        "android_client_info": {
+          "package_name": "com.example.fyp_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCMpqYM1Ez17m_2rJd39_IkDayZjdT-Cg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
